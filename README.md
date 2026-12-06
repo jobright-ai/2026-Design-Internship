@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Girl Dinner Social](www.instagram.com/girldinnersocial/)** | **[Graphic Design Intern (Social Media)](https://jobright.ai/jobs/info/6b15bc9f7a738ffbabad84d7?utm_campaign=1049&utm_source=git)** | United States | On Site | Dec 06 |
 | **[Manuscript Media Co.](www.manuscriptmedia.co)** | **[Creative Strategy Intern (Social Media)](https://jobright.ai/jobs/info/6b15bc6ca46132e54641b55d?utm_campaign=1049&utm_source=git)** | Louisville, KY, United States | Hybrid | Dec 06 |
 | **[Lyft](https://www.lyft.com/)** | **[UX Research Intern (Summer 2027)](https://jobright.ai/jobs/info/6aa48db0f7baf881567cf22f?utm_campaign=1049&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 06 |
 | **[ICE](https://www.ice.com)** | **[Summer Internship Program 2027 - User Experience (UX) Designer Intern](https://jobright.ai/jobs/info/6adbc32e0a4cc7090f974965?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 06 |
@@ -103,8 +102,8 @@ For a complete list, click the following sortable link below:
 | **[NetCyberOps](https://www.netcyberops.com)** | **[UI/UX Intern](https://jobright.ai/jobs/info/6b13429b1d0a5ca530b42514?utm_campaign=1049&utm_source=git)** | Salt Lake City, UT, United States | Remote | Dec 04 |
 | **[The Optical Foundry](https://www.ogieyewear.com)** | **[Multimedia Design Intern](https://jobright.ai/jobs/info/6b135a1a8871bada0e28216d?utm_campaign=1049&utm_source=git)** | New Hope, MN, United States | On Site | Dec 04 |
 | **[INGAGE Institute: The World of Risks in the AI Era](https://ingage.institute/)** | **[Designer 2D/3D (traineeship)](https://jobright.ai/jobs/info/6b13131d1d0a5ca530b405b4?utm_campaign=1049&utm_source=git)** | Indiana, United States | Remote | Dec 04 |
-| **[AARP](http://www.aarp.org)** | **[Venture Studio Intern](https://jobright.ai/jobs/info/6b11ca9ea7230599b17dc59b?utm_campaign=1049&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 04 |
-| ↳ | **[Venture Studio Intern (Spring 2027)](https://jobright.ai/jobs/info/6ada2d92950ef68d51854b41?utm_campaign=1049&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 04 |
+| **[AARP](http://www.aarp.org)** | **[Venture Studio Intern (Spring 2027)](https://jobright.ai/jobs/info/6ada2d92950ef68d51854b41?utm_campaign=1049&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 04 |
+| ↳ | **[Venture Studio Intern](https://jobright.ai/jobs/info/6b11ca9ea7230599b17dc59b?utm_campaign=1049&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 04 |
 | **[Coinbase](https://www.coinbase.com)** | **[Product Design Intern](https://jobright.ai/jobs/info/6aa08bc03b5aa83237b09cdd?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 04 |
 | **[IBM](http://www.ibm.com)** | **[UX Designer Intern 2027](https://jobright.ai/jobs/info/6b12fcee27e95e21ac715bc5?utm_campaign=1049&utm_source=git)** | Yorktown Heights, NY, United States | On Site | Dec 04 |
 | **[Hyundai Motor Company](https://www.hyundai.com)** | **[GDC Exterior Design Intern (Internship - Summer 2027)](https://jobright.ai/jobs/info/6b12ef3464a918e3999f67a9?utm_campaign=1049&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 04 |
@@ -130,8 +129,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Content Design Intern (Monetization Ads) - 2027 Summer](https://jobright.ai/jobs/info/6a7fcfcfe51a1e18a2416215?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Creative Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a750ba5b17cba569035903b?utm_campaign=1049&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
 | ↳ | **[Effect Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a7284ff45b6af1c30dbf071?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[AI Product Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a7284d871acd469eeda85e3?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Product Design Intern (Monetization Ads) - 2027 Summer](https://jobright.ai/jobs/info/6a82c74f3eeac101cfa9bfc9?utm_campaign=1049&utm_source=git)** | San Jose | On Site | Dec 03 |
+| ↳ | **[AI Product Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a7284d871acd469eeda85e3?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | **[Zebra Technologies](https://www.zebra.com)** | **[2027 Summer Internship (US) - Interior Design](https://jobright.ai/jobs/info/6b11fa91085aa0770a931825?utm_campaign=1049&utm_source=git)** | Holtsville, NY, United States | On Site | Dec 03 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Design Co-op Summer 2027](https://jobright.ai/jobs/info/6ab45056ef911c35dffa4a18?utm_campaign=1049&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 03 |
 | **[Westminster-Canterbury on Chesapeake Bay & Senior Options, LLC](https://www.wcbay.com/)** | **[Intern (Interior Design)](https://jobright.ai/jobs/info/6b11f7af085aa0770a93171c?utm_campaign=1049&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 03 |
@@ -152,9 +151,10 @@ For a complete list, click the following sortable link below:
 | **[WebstaurantStore](http://www.webstaurantstore.com/)** | **[UX Product Design Intern](https://jobright.ai/jobs/info/6b11f317cb4e76ecee63ceaf?utm_campaign=1049&utm_source=git)** | Alaska, United States | Remote | Dec 03 |
 | ↳ | **[Product Design Intern - Marketing Sites (Remote)](https://jobright.ai/jobs/info/6b11f31316fb26a9adf2e435?utm_campaign=1049&utm_source=git)** | Alaska, United States | Remote | Dec 03 |
 | **[Kimley-Horn](https://www.kimley-horn.com/)** | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b11eeef59467c9f3c097eee?utm_campaign=1049&utm_source=git)** | Doral, FL, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6ace5b8fba99f15ef412456c?utm_campaign=1049&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a906b0c8ffa38557e6ccca9?utm_campaign=1049&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6abd2eafd9621c5b2838a66e?utm_campaign=1049&utm_source=git)** | Naples, FL, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af362b7f6053e296fc7bebc?utm_campaign=1049&utm_source=git)** | Woodstock, GA, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a70dfd7357dfc6ff2b3ba00?utm_campaign=1049&utm_source=git)** | Vero Beach, FL, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a9192419864261ccd29d74e?utm_campaign=1049&utm_source=git)** | Dallas, TX, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6ada5fc203d2da7528914769?utm_campaign=1049&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af36317f6053e296fc7bf09?utm_campaign=1049&utm_source=git)** | Stuart, FL, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6ae30eecd45dc30fb7d27473?utm_campaign=1049&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a90c7810bd89e205d24c536?utm_campaign=1049&utm_source=git)** | Summerville, SC, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6abd118f4ac55253f5d5b0d1?utm_campaign=1049&utm_source=git)** | Austin, TX, United States | On Site | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
