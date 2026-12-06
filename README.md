@@ -57,8 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Girl Dinner Social](www.instagram.com/girldinnersocial/)** | **[Graphic Design Intern (Social Media)](https://jobright.ai/jobs/info/6b15bc9f7a738ffbabad84d7?utm_campaign=1049&utm_source=git)** | United States | On Site | Dec 06 |
+| **[Manuscript Media Co.](www.manuscriptmedia.co)** | **[Creative Strategy Intern (Social Media)](https://jobright.ai/jobs/info/6b15bc6ca46132e54641b55d?utm_campaign=1049&utm_source=git)** | Louisville, KY, United States | Hybrid | Dec 06 |
 | **[Lyft](https://www.lyft.com/)** | **[UX Research Intern (Summer 2027)](https://jobright.ai/jobs/info/6aa48db0f7baf881567cf22f?utm_campaign=1049&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 06 |
-| **[Girl Dinner Social](www.instagram.com/girldinnersocial/)** | **[Graphic Design Internship](https://jobright.ai/jobs/info/6b15a20b762b44279960edf0?utm_campaign=1049&utm_source=git)** | United States | On Site | Dec 06 |
 | **[ICE](https://www.ice.com)** | **[Summer Internship Program 2027 - User Experience (UX) Designer Intern](https://jobright.ai/jobs/info/6adbc32e0a4cc7090f974965?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 06 |
 | **[Tractian](https://tractian.com)** | **[Product Design Intern](https://jobright.ai/jobs/info/6abed9e68ff3fb9b3bc764a0?utm_campaign=1049&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 06 |
 | **[Ilitch Companies](https://www.ilitchholdings.com)** | **[Graphic Design Intern](https://jobright.ai/jobs/info/6af87c5786a9b19681afa1a0?utm_campaign=1049&utm_source=git)** | Detroit, MI, United States | Hybrid | Dec 06 |
@@ -87,7 +88,6 @@ For a complete list, click the following sortable link below:
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Motion and Graphics Design, College Associate](https://jobright.ai/jobs/info/6b13695719a2251d9057d521?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[Shure](http://www.shure.com)** | **[User Experience Design (UX) Intern](https://jobright.ai/jobs/info/6b137ea094d171c12f0e2341?utm_campaign=1049&utm_source=git)** | Niles, IL, United States | Remote | Dec 04 |
 | ↳ | **[Industrial Design Intern](https://jobright.ai/jobs/info/6b137e81de6c72603b512808?utm_campaign=1049&utm_source=git)** | Niles, IL, United States | Hybrid | Dec 04 |
-| **[Viega LLC](https://viega.us)** | **[Graphic Design & Creative Technology Marketing Intern - Summer 2027](https://jobright.ai/jobs/info/6b124c5eceef8eadd2d73f4c?utm_campaign=1049&utm_source=git)** | Broomfield, CO, United States | On Site | Dec 04 |
 | **[Lucid Motors](http://lucidmotors.com)** | **[Intern, Exterior Design, Summer 2027](https://jobright.ai/jobs/info/6b00f8372ad6cde5ef25059e?utm_campaign=1049&utm_source=git)** | Newark, CA, United States | On Site | Dec 04 |
 | **[Tesla](https://www.tesla.com)** | **[Internship, Architecture, Design Studio (Summer 2027)](https://jobright.ai/jobs/info/6b1362fc77e3753873e1e3c1?utm_campaign=1049&utm_source=git)** | Austin, TX, United States | On Site | Dec 04 |
 | **[OCLC](http://www.oclc.org)** | **[UX Accessibility Intern](https://jobright.ai/jobs/info/6b134d3777e3753873e1da82?utm_campaign=1049&utm_source=git)** | Dublin, OH, United States | Hybrid | Dec 04 |
@@ -103,8 +103,8 @@ For a complete list, click the following sortable link below:
 | **[NetCyberOps](https://www.netcyberops.com)** | **[UI/UX Intern](https://jobright.ai/jobs/info/6b13429b1d0a5ca530b42514?utm_campaign=1049&utm_source=git)** | Salt Lake City, UT, United States | Remote | Dec 04 |
 | **[The Optical Foundry](https://www.ogieyewear.com)** | **[Multimedia Design Intern](https://jobright.ai/jobs/info/6b135a1a8871bada0e28216d?utm_campaign=1049&utm_source=git)** | New Hope, MN, United States | On Site | Dec 04 |
 | **[INGAGE Institute: The World of Risks in the AI Era](https://ingage.institute/)** | **[Designer 2D/3D (traineeship)](https://jobright.ai/jobs/info/6b13131d1d0a5ca530b405b4?utm_campaign=1049&utm_source=git)** | Indiana, United States | Remote | Dec 04 |
-| **[AARP](http://www.aarp.org)** | **[Venture Studio Intern (Spring 2027)](https://jobright.ai/jobs/info/6ada2d92950ef68d51854b41?utm_campaign=1049&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 04 |
-| ↳ | **[Venture Studio Intern](https://jobright.ai/jobs/info/6b11ca9ea7230599b17dc59b?utm_campaign=1049&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 04 |
+| **[AARP](http://www.aarp.org)** | **[Venture Studio Intern](https://jobright.ai/jobs/info/6b11ca9ea7230599b17dc59b?utm_campaign=1049&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 04 |
+| ↳ | **[Venture Studio Intern (Spring 2027)](https://jobright.ai/jobs/info/6ada2d92950ef68d51854b41?utm_campaign=1049&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 04 |
 | **[Coinbase](https://www.coinbase.com)** | **[Product Design Intern](https://jobright.ai/jobs/info/6aa08bc03b5aa83237b09cdd?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 04 |
 | **[IBM](http://www.ibm.com)** | **[UX Designer Intern 2027](https://jobright.ai/jobs/info/6b12fcee27e95e21ac715bc5?utm_campaign=1049&utm_source=git)** | Yorktown Heights, NY, United States | On Site | Dec 04 |
 | **[Hyundai Motor Company](https://www.hyundai.com)** | **[GDC Exterior Design Intern (Internship - Summer 2027)](https://jobright.ai/jobs/info/6b12ef3464a918e3999f67a9?utm_campaign=1049&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 04 |
@@ -152,9 +152,9 @@ For a complete list, click the following sortable link below:
 | **[WebstaurantStore](http://www.webstaurantstore.com/)** | **[UX Product Design Intern](https://jobright.ai/jobs/info/6b11f317cb4e76ecee63ceaf?utm_campaign=1049&utm_source=git)** | Alaska, United States | Remote | Dec 03 |
 | ↳ | **[Product Design Intern - Marketing Sites (Remote)](https://jobright.ai/jobs/info/6b11f31316fb26a9adf2e435?utm_campaign=1049&utm_source=git)** | Alaska, United States | Remote | Dec 03 |
 | **[Kimley-Horn](https://www.kimley-horn.com/)** | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b11eeef59467c9f3c097eee?utm_campaign=1049&utm_source=git)** | Doral, FL, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620c8460ce5352ae3e751?utm_campaign=1049&utm_source=git)** | Memphis, TN, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620d6dbad4c4bd25048bb?utm_campaign=1049&utm_source=git)** | Summerville, SC, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af3992c769e9374033c8067?utm_campaign=1049&utm_source=git)** | Naples, FL, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af3995180020ca3a897757c?utm_campaign=1049&utm_source=git)** | Houston, TX, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a90c7802e254e06fb9f2e9b?utm_campaign=1049&utm_source=git)** | Greenville, SC, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6ace5b8fba99f15ef412456c?utm_campaign=1049&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a906b0c8ffa38557e6ccca9?utm_campaign=1049&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6abd2eafd9621c5b2838a66e?utm_campaign=1049&utm_source=git)** | Naples, FL, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af362b7f6053e296fc7bebc?utm_campaign=1049&utm_source=git)** | Woodstock, GA, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a70dfd7357dfc6ff2b3ba00?utm_campaign=1049&utm_source=git)** | Vero Beach, FL, United States | On Site | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
