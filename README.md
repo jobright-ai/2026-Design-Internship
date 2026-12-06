@@ -64,7 +64,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Internship, UX Design, Design Studio (Summer 2027)](https://jobright.ai/jobs/info/6b14af71b9ba3f5e952ffe3f?utm_campaign=1049&utm_source=git)** | Fremont, CA, United States | On Site | Dec 05 |
 | ↳ | **[Internship, CMF Design, Design Studio (Summer 2027)](https://jobright.ai/jobs/info/6b14af6a8417a14ef1862cea?utm_campaign=1049&utm_source=git)** | Hawthorne, CA, United States | On Site | Dec 05 |
 | **[Federal Home Loan Bank of Dallas](https://www.fhlb.com/)** | **[2027 Summer Digital & Graphic Design Intern](https://jobright.ai/jobs/info/6ac00b47372c01f6cd72a440?utm_campaign=1049&utm_source=git)** | Irving, TX, United States | On Site | Dec 05 |
-| **[Fehr Graham Engineering & Environmental](https://www.fehrgraham.com/)** | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0ef5c2b92357529f91f538?utm_campaign=1049&utm_source=git)** | Rockford, IL, United States | On Site | Dec 05 |
+| **[Fehr Graham Engineering & Environmental](https://www.fehrgraham.com/)** | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0ef0bbb92357529f91f2cf?utm_campaign=1049&utm_source=git)** | Rockford, IL, United States | On Site | Dec 05 |
 | **[Ogilvy Health](https://ogilvyhealth.com/)** | **[2027 Ogilvy Creative Summer Internship](https://jobright.ai/jobs/info/6b01fd249378f7b150e11648?utm_campaign=1049&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 05 |
 | **[Imagine](https://www.theimaginegroup.com)** | **[Summer 2027 Creative Intern](https://jobright.ai/jobs/info/6af70c8d824228640064181d?utm_campaign=1049&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 05 |
 | **[Mead & Hunt](https://meadhunt.com/)** | **[Architectural Summer Intern](https://jobright.ai/jobs/info/6af774b2d0eefb7d11b8c90f?utm_campaign=1049&utm_source=git)** | Portland, Oregon, United States | On Site | Dec 05 |
@@ -120,12 +120,12 @@ For a complete list, click the following sortable link below:
 | ↳ | **[UX Product Design Intern](https://jobright.ai/jobs/info/6b125414085aa0770a93371d?utm_campaign=1049&utm_source=git)** | Alaska, United States | Remote | Dec 03 |
 | **[Crusoe](https://crusoe.ai)** | **[Digital Design Intern](https://jobright.ai/jobs/info/6b12076b59467c9f3c098efc?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 03 |
 | **[Complex NTWRK](https://www.complex.com)** | **[Design Intern - College Credit 2027](https://jobright.ai/jobs/info/6b11b236a7230599b17db6e6?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
-| **[TikTok](https://www.tiktok.com)** | **[Content Design Intern (Monetization Ads) - 2027 Summer](https://jobright.ai/jobs/info/6a7fcfcfe51a1e18a2416215?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Product Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a7284decb96192a3684e64b?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
+| **[TikTok](https://www.tiktok.com)** | **[Product Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a7284decb96192a3684e64b?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
+| ↳ | **[Content Design Intern (Monetization Ads) - 2027 Summer](https://jobright.ai/jobs/info/6a7fcfcfe51a1e18a2416215?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Creative Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a750ba5b17cba569035903b?utm_campaign=1049&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
 | ↳ | **[Effect Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a7284ff45b6af1c30dbf071?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Product Design Intern (Monetization Ads) - 2027 Summer](https://jobright.ai/jobs/info/6a82c74f3eeac101cfa9bfc9?utm_campaign=1049&utm_source=git)** | San Jose | On Site | Dec 03 |
 | ↳ | **[AI Product Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a7284d871acd469eeda85e3?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
+| ↳ | **[Product Design Intern (Monetization Ads) - 2027 Summer](https://jobright.ai/jobs/info/6a82c74f3eeac101cfa9bfc9?utm_campaign=1049&utm_source=git)** | San Jose | On Site | Dec 03 |
 | **[Zebra Technologies](https://www.zebra.com)** | **[2027 Summer Internship (US) - Interior Design](https://jobright.ai/jobs/info/6b11fa91085aa0770a931825?utm_campaign=1049&utm_source=git)** | Holtsville, NY, United States | On Site | Dec 03 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Design Co-op Summer 2027](https://jobright.ai/jobs/info/6ab45056ef911c35dffa4a18?utm_campaign=1049&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 03 |
 | **[Westminster-Canterbury on Chesapeake Bay & Senior Options, LLC](https://www.wcbay.com/)** | **[Intern (Interior Design)](https://jobright.ai/jobs/info/6b11f7af085aa0770a93171c?utm_campaign=1049&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 03 |
@@ -146,15 +146,15 @@ For a complete list, click the following sortable link below:
 | **[WebstaurantStore](http://www.webstaurantstore.com/)** | **[UX Product Design Intern](https://jobright.ai/jobs/info/6b11f317cb4e76ecee63ceaf?utm_campaign=1049&utm_source=git)** | Alaska, United States | Remote | Dec 03 |
 | ↳ | **[Product Design Intern - Marketing Sites (Remote)](https://jobright.ai/jobs/info/6b11f31316fb26a9adf2e435?utm_campaign=1049&utm_source=git)** | Alaska, United States | Remote | Dec 03 |
 | **[Kimley-Horn](https://www.kimley-horn.com/)** | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b11eeef59467c9f3c097eee?utm_campaign=1049&utm_source=git)** | Doral, FL, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6aad84c43d96632d741ae659?utm_campaign=1049&utm_source=git)** | Dallas, TX, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b11cba91ea92104b5f85c10?utm_campaign=1049&utm_source=git)** | Oakland, CA, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6abd2eb8372c01f6cd71eac3?utm_campaign=1049&utm_source=git)** | Naples, FL, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af367317c81de7a524bf03d?utm_campaign=1049&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a906af47c32860d14cf9457?utm_campaign=1049&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a90c783a19886486676329c?utm_campaign=1049&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af3992e10c7aed77861c22e?utm_campaign=1049&utm_source=git)** | Memphis, TN, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6aeb859b765815f7d7461391?utm_campaign=1049&utm_source=git)** | Greenwood Village, CO, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a8f21add7c91d0cf446dcdf?utm_campaign=1049&utm_source=git)** | Houston, TX, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af3992310c7aed77861c203?utm_campaign=1049&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6abc2c2692b2612ef0f8d820?utm_campaign=1049&utm_source=git)** | Frisco, TX, United States | On Site | Dec 03 |
 | ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af36500769e9374033c5c1a?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af39947769e9374033c80d3?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af364b080020ca3a897506a?utm_campaign=1049&utm_source=git)** | Greenville, SC, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a90ce9dd96ad228f12634aa?utm_campaign=1049&utm_source=git)** | Summerville, SC, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af361d510c7aed778619ce0?utm_campaign=1049&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af3992610c7aed77861c210?utm_campaign=1049&utm_source=git)** | Frisco, TX, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af47e802278454e18c358c9?utm_campaign=1049&utm_source=git)** | Gainesville, FL, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6ae36b5d77c09cb3bd4a5af8?utm_campaign=1049&utm_source=git)** | Columbus, OH, United States | On Site | Dec 03 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a90732e0bd89e205d24a6c1?utm_campaign=1049&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 03 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620fc3e56157448ed3b72?utm_campaign=1049&utm_source=git)** | Greenville, SC, United States | On Site | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
