@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[The Haskell Company](http://www.haskell.com)** | **[Summer 2027 Architecture Intern](https://jobright.ai/jobs/info/6b16c6101b008128d0cd2634?utm_campaign=1049&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 07 |
+| **[vineyard vines](http://www.vineyardvines.com)** | **[Spring 2027 Internship - Outlet Design](https://jobright.ai/jobs/info/6afa5faaa68705504bebba59?utm_campaign=1049&utm_source=git)** | Stamford, CT, United States | On Site | Dec 07 |
 | **[leManoosh](https://lemanoosh.com)** | **[Internship, Industrial Design, Design Studio (Summer 2027)](https://jobright.ai/jobs/info/6b16b53ca0ce988b34cf6291?utm_campaign=1049&utm_source=git)** | Hawthorne, CA, United States | On Site | Dec 07 |
 | **[Kimley-Horn](https://www.kimley-horn.com/)** | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620d6dbad4c4bd25048bd?utm_campaign=1049&utm_source=git)** | Woodstock, GA, United States | On Site | Dec 07 |
 | **[BMW Group](http://www.bmwgroup.com)** | **[IT Communications and Graphics Design Intern (Summer 2027)](https://jobright.ai/jobs/info/6b16979fa0ce988b34cf5b51?utm_campaign=1049&utm_source=git)** | Greenville, SC, United States | On Site | Dec 07 |
@@ -66,6 +68,7 @@ For a complete list, click the following sortable link below:
 | **[DoorDash](http://www.doordash.com)** | **[Product Design, Intern (Summer 2027)](https://jobright.ai/jobs/info/6aa88a9da77a53f5a1579f91?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 07 |
 | **[Retrofête](https://retrofete.com/)** | **[Social Media Intern](https://jobright.ai/jobs/info/6b16a0619f42096f7bd8e1d4?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 07 |
 | **[Tesla](https://www.tesla.com)** | **[Internship, Interior Vehicle Design, Design Studio (Summer 2027)](https://jobright.ai/jobs/info/6b16096d9f42096f7bd8c3ff?utm_campaign=1049&utm_source=git)** | Hawthorne, CA, United States | On Site | Dec 06 |
+| **[Girl Dinner Social](www.instagram.com/girldinnersocial/)** | **[Graphic Design Intern (Remote, Chicago Preferred)](https://jobright.ai/jobs/info/6b16c4a81b008128d0cd251f?utm_campaign=1049&utm_source=git)** | United States | Remote | Dec 06 |
 | **[Atria Management Company](http://AtriaCareers.com)** | **[Interior Design Intern - Kentucky](https://jobright.ai/jobs/info/6af0611a0fe787d00ed1dfb0?utm_campaign=1049&utm_source=git)** | Louisville, KY, United States | On Site | Dec 06 |
 | **[Manuscript Media Co.](www.manuscriptmedia.co)** | **[Creative Strategy Intern (Social Media)](https://jobright.ai/jobs/info/6b15bc6ca46132e54641b55d?utm_campaign=1049&utm_source=git)** | Louisville, KY, United States | Hybrid | Dec 06 |
 | **[Lyft](https://www.lyft.com/)** | **[UX Research Intern (Summer 2027)](https://jobright.ai/jobs/info/6aa48db0f7baf881567cf22f?utm_campaign=1049&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 06 |
@@ -140,8 +143,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Content Design Intern (Monetization Ads) - 2027 Summer](https://jobright.ai/jobs/info/6a7fcfcfe51a1e18a2416215?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Creative Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a750ba5b17cba569035903b?utm_campaign=1049&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
 | ↳ | **[Effect Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a7284ff45b6af1c30dbf071?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Product Design Intern (Monetization Ads) - 2027 Summer](https://jobright.ai/jobs/info/6a82c74f3eeac101cfa9bfc9?utm_campaign=1049&utm_source=git)** | San Jose | On Site | Dec 03 |
 | ↳ | **[AI Product Design Intern (TikTok-Design) - 2027 Summer](https://jobright.ai/jobs/info/6a7284d871acd469eeda85e3?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
+| ↳ | **[Product Design Intern (Monetization Ads) - 2027 Summer](https://jobright.ai/jobs/info/6a82c74f3eeac101cfa9bfc9?utm_campaign=1049&utm_source=git)** | San Jose | On Site | Dec 03 |
 | **[Zebra Technologies](https://www.zebra.com)** | **[2027 Summer Internship (US) - Interior Design](https://jobright.ai/jobs/info/6b11fa91085aa0770a931825?utm_campaign=1049&utm_source=git)** | Holtsville, NY, United States | On Site | Dec 03 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Design Co-op Summer 2027](https://jobright.ai/jobs/info/6ab45056ef911c35dffa4a18?utm_campaign=1049&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 03 |
 | **[Westminster-Canterbury on Chesapeake Bay & Senior Options, LLC](https://www.wcbay.com/)** | **[Intern (Interior Design)](https://jobright.ai/jobs/info/6b11f7af085aa0770a93171c?utm_campaign=1049&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 03 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern, Automotive Design - Spring 2027](https://jobright.ai/jobs/info/6b12102516fb26a9adf2f340?utm_campaign=1049&utm_source=git)** | Santa Monica, CA, United States | Hybrid | Dec 03 |
 | **[Anthropologie Weddings](https://www.bhldn.com)** | **[Terrain Design Services Intern - Delaware Valley University](https://jobright.ai/jobs/info/6b11c6fd2334ce8f253c224a?utm_campaign=1049&utm_source=git)** | Doylestown, PA, United States | On Site | Dec 03 |
 | **[Populous](https://populous.com/)** | **[Graphic Design Intern - Summer 2027](https://jobright.ai/jobs/info/6b134b9e8871bada0e281a89?utm_campaign=1049&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 03 |
-| **[Kimley-Horn](https://www.kimley-horn.com/)** | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b12051859467c9f3c098e41?utm_campaign=1049&utm_source=git)** | Doral, FL, United States | On Site | Dec 03 |
-| **[OTTO Engineering, Inc.](http://www.ottoexcellence.com)** | **[Multimedia Design Intern - Summer 2027](https://jobright.ai/jobs/info/6aea0bd91ba298c77776e93b?utm_campaign=1049&utm_source=git)** | Carpentersville, IL, United States | On Site | Dec 03 |
-| **[STV](http://www.stvinc.com/)** | **[Interior Design Intern - Summer 2027](https://jobright.ai/jobs/info/6b11ca8effcc4a68edc527dd?utm_campaign=1049&utm_source=git)** | Chicago, IL, United States | On Site | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
