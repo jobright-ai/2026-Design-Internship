@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Burns Engineering, Inc.](http://burns-group.com)** | **[Proposal Intern - Summer 2027](https://jobright.ai/jobs/info/6afc74e307bef169f50015b3?utm_campaign=1049&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 09 |
 | **[GE Appliances, a Haier company](http://geappliancesco.com/)** | **[Interaction Design Internship (Year-Long)](https://jobright.ai/jobs/info/6b0d865c4ecd54c2a7ec8674?utm_campaign=1049&utm_source=git)** | Louisville, KY, United States | On Site | Dec 08 |
 | ↳ | **[Industrial Design Internship (Year-Long)](https://jobright.ai/jobs/info/6b0d8656621caf01dbd9c0a3?utm_campaign=1049&utm_source=git)** | Louisville, KY, United States | On Site | Dec 08 |
 | **[Zoox](https://www.zoox.com/)** | **[UX Researcher Intern, Rider Experience [Summer 2027]](https://jobright.ai/jobs/info/6b188ff12577beec1bc185aa?utm_campaign=1049&utm_source=git)** | Foster City, CA, United States | Hybrid | Dec 08 |
@@ -70,53 +71,53 @@ For a complete list, click the following sortable link below:
 | **[Mouser](http://mouser.com)** | **[User Experience Designer UXD Intern](https://jobright.ai/jobs/info/6b188eb6125a56f8b6ca4830?utm_campaign=1049&utm_source=git)** | Mansfield, TX, United States | On Site | Dec 08 |
 | **[HFG Architecture](http://hfgarchitecture.com)** | **[Architecture Intern](https://jobright.ai/jobs/info/6b1888e4125a56f8b6ca43aa?utm_campaign=1049&utm_source=git)** | Wichita, KS, United States | On Site | Dec 08 |
 | **[Langan Engineering & Environmental Services](http://www.langan.com)** | **[Intern - Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6b186707a54f2b9c74e670a0?utm_campaign=1049&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 08 |
-| ↳ | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6ad2732b810010ec72f58272?utm_campaign=1049&utm_source=git)** | Boston, MA, United States | On Site | Dec 08 |
 | ↳ | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6ab1b2a4f9692ca98b04b610?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 08 |
-| ↳ | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6ad28978810010ec72f58927?utm_campaign=1049&utm_source=git)** | New Haven, CT, United States | On Site | Dec 08 |
-| ↳ | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6b1866dc6e492f1d10aa90ef?utm_campaign=1049&utm_source=git)** | Arlington, VA, United States | On Site | Dec 08 |
-| ↳ | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6aa3a019959a10d7230d2d03?utm_campaign=1049&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 08 |
 | ↳ | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6b1866f1125a56f8b6ca2d74?utm_campaign=1049&utm_source=git)** | Doylestown, PA, United States | On Site | Dec 08 |
 | ↳ | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6ad2733083ada13a9da05f38?utm_campaign=1049&utm_source=git)** | Parsippany, NJ, United States | On Site | Dec 08 |
-| **[Kimley-Horn](https://www.kimley-horn.com/)** | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af49bcacbd2ee75d155b5b4?utm_campaign=1049&utm_source=git)** | Gainesville, FL, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6aad84c8de327d3e210d2e80?utm_campaign=1049&utm_source=git)** | Summerville, SC, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a919368a27a2d3c9848897e?utm_campaign=1049&utm_source=git)** | Dallas, TX, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6afb391b04af1c9f075c5617?utm_campaign=1049&utm_source=git)** | Holly Springs, NC, United States | On Site | Dec 08 |
+| ↳ | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6ad28978810010ec72f58927?utm_campaign=1049&utm_source=git)** | New Haven, CT, United States | On Site | Dec 08 |
+| ↳ | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6ad2732b810010ec72f58272?utm_campaign=1049&utm_source=git)** | Boston, MA, United States | On Site | Dec 08 |
+| ↳ | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6b1866dc6e492f1d10aa90ef?utm_campaign=1049&utm_source=git)** | Arlington, VA, United States | On Site | Dec 08 |
+| ↳ | **[Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://jobright.ai/jobs/info/6aa3a019959a10d7230d2d03?utm_campaign=1049&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 08 |
+| **[Kimley-Horn](https://www.kimley-horn.com/)** | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a907324a19886486676133f?utm_campaign=1049&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620f53e56157448ed3b56?utm_campaign=1049&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a8f9808d96ad228f125e2cc?utm_campaign=1049&utm_source=git)** | Houston, TX, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620d6dbad4c4bd25048bd?utm_campaign=1049&utm_source=git)** | Woodstock, GA, United States | On Site | Dec 08 |
 | ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620d90e7eacd1ea6464c4?utm_campaign=1049&utm_source=git)** | Mobile, Alabama, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6aa453cef3aa936e2cdb0d43?utm_campaign=1049&utm_source=git)** | Woodstock, GA, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b12051859467c9f3c098e41?utm_campaign=1049&utm_source=git)** | Doral, FL, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a8372113eeac101cfa9fd63?utm_campaign=1049&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af3995180020ca3a897757c?utm_campaign=1049&utm_source=git)** | Houston, TX, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6afb461204af1c9f075c5ef5?utm_campaign=1049&utm_source=git)** | Cary, NC, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0dfa612899ca384738c147?utm_campaign=1049&utm_source=git)** | Orlando, FL, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0e35044029c9324c3de357?utm_campaign=1049&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af362b64ac248020e8d0767?utm_campaign=1049&utm_source=git)** | Columbus, OH, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6abd2eb8372c01f6cd71eac3?utm_campaign=1049&utm_source=git)** | Naples, FL, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a90ce968ffa38557e6cef80?utm_campaign=1049&utm_source=git)** | Fort Mill, SC, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af3630f80020ca3a8975015?utm_campaign=1049&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af39924769e9374033c8051?utm_campaign=1049&utm_source=git)** | Stuart, FL, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a7c7350a346cb6c8d5edbf8?utm_campaign=1049&utm_source=git)** | Austin, TX, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af362dc80020ca3a8974fca?utm_campaign=1049&utm_source=git)** | Vero Beach, FL, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6ae30ef4d45dc30fb7d2747f?utm_campaign=1049&utm_source=git)** | Mobile, AL, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620fc3e56157448ed3b72?utm_campaign=1049&utm_source=git)** | Greenville, SC, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6ad10de1ae21edea94fd31b5?utm_campaign=1049&utm_source=git)** | Memphis, TN, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6aad84c16956574eac8b62b7?utm_campaign=1049&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a906af47c32860d14cf9457?utm_campaign=1049&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a90c7810bd89e205d24c536?utm_campaign=1049&utm_source=git)** | Summerville, SC, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0df22b621caf01dbda00eb?utm_campaign=1049&utm_source=git)** | Orlando, FL, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6ad10f18256e49282e6521f2?utm_campaign=1049&utm_source=git)** | Memphis, TN, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620c471c8f4e3660ebbc8?utm_campaign=1049&utm_source=git)** | Naples, FL, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6afb334f7d1820d918c277cd?utm_campaign=1049&utm_source=git)** | Cary, NC, United States | On Site | Dec 08 |
 | ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af3992310c7aed77861c203?utm_campaign=1049&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620af45a65b5da366e873?utm_campaign=1049&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0730992c2b1d2eebe12d1b?utm_campaign=1049&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a906af47c32860d14cf9457?utm_campaign=1049&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af3992080020ca3a89774da?utm_campaign=1049&utm_source=git)** | Columbus, OH, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af39949f6053e296fc7e3ec?utm_campaign=1049&utm_source=git)** | Dallas, TX, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af367317c81de7a524bf03d?utm_campaign=1049&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af3992610c7aed77861c210?utm_campaign=1049&utm_source=git)** | Frisco, TX, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6afb391b04af1c9f075c5617?utm_campaign=1049&utm_source=git)** | Holly Springs, NC, United States | On Site | Dec 08 |
 | ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6ace5b9ca0453f9ba62482ed?utm_campaign=1049&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af364e6f6053e296fc7bfa5?utm_campaign=1049&utm_source=git)** | Greenwood Village, CO, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af3636c7c81de7a524bef63?utm_campaign=1049&utm_source=git)** | Frisco, TX, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b11a9a11ea92104b5f843b0?utm_campaign=1049&utm_source=git)** | Escondido, CA, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b11a88a1ea92104b5f84366?utm_campaign=1049&utm_source=git)** | Escondido, CA, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b085ee303dd5bd15ba47216?utm_campaign=1049&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af399217c81de7a524c13a6?utm_campaign=1049&utm_source=git)** | Franklin, TN, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af39924769e9374033c8051?utm_campaign=1049&utm_source=git)** | Stuart, FL, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b185c2e2577beec1bc16613?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af367697c81de7a524bf052?utm_campaign=1049&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6a90c7acd96ad228f12633e9?utm_campaign=1049&utm_source=git)** | Fort Mill, SC, United States | On Site | Dec 08 |
 | ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b11cba91ea92104b5f85c10?utm_campaign=1049&utm_source=git)** | Oakland, CA, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b1852d26e492f1d10aa83e8?utm_campaign=1049&utm_source=git)** | San Jose, CA, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6aeb7fb965311d97105b9480?utm_campaign=1049&utm_source=git)** | Greenwood Village, CO, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af39938769e9374033c8096?utm_campaign=1049&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 08 |
-| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6afb43b204af1c9f075c5d69?utm_campaign=1049&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b12051859467c9f3c098e41?utm_campaign=1049&utm_source=git)** | Doral, FL, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0e13364ecd54c2a7ecd644?utm_campaign=1049&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620ef3e56157448ed3b3c?utm_campaign=1049&utm_source=git)** | Franklin, TN, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b11a9a11ea92104b5f843b0?utm_campaign=1049&utm_source=git)** | Escondido, CA, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af367277c81de7a524bf026?utm_campaign=1049&utm_source=git)** | Austin, TX, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620a771c8f4e3660ebb54?utm_campaign=1049&utm_source=git)** | Greenwood Village, CO, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af5fa6b8cc703bba47ae8d1?utm_campaign=1049&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620ef3e56157448ed3b3d?utm_campaign=1049&utm_source=git)** | Vero Beach, FL, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6acfb55d2cc4e9d17e909f51?utm_campaign=1049&utm_source=git)** | Mobile, AL, United States | On Site | Dec 08 |
 | ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6ace5b8fba99f15ef412456c?utm_campaign=1049&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6afb46147d1820d918c28541?utm_campaign=1049&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af39938769e9374033c8096?utm_campaign=1049&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6aeb7fb965311d97105b9480?utm_campaign=1049&utm_source=git)** | Greenwood Village, CO, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0729e0b624dcc57de77f36?utm_campaign=1049&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6af49bcacbd2ee75d155b5b4?utm_campaign=1049&utm_source=git)** | Gainesville, FL, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b11a88a1ea92104b5f84366?utm_campaign=1049&utm_source=git)** | Escondido, CA, United States | On Site | Dec 08 |
+| ↳ | **[Landscape Architecture Intern](https://jobright.ai/jobs/info/6b0620fc3e56157448ed3b72?utm_campaign=1049&utm_source=git)** | Greenville, SC, United States | On Site | Dec 08 |
 | **[Sourcebooks](http://www.sourcebooks.com/)** | **[Summer Intern – Children’s Design, Sourcebooks Kids (Naperville, IL)](https://jobright.ai/jobs/info/6b1830cf75229156218a1df3?utm_campaign=1049&utm_source=git)** | Naperville, IL, United States | Hybrid | Dec 08 |
 | **[Pure Fishing](https://www.purefishing.com)** | **[Intern - Graphic Design](https://jobright.ai/jobs/info/6b187a882577beec1bc179ca?utm_campaign=1049&utm_source=git)** | Columbia, SC, United States | On Site | Dec 08 |
 | **[City of Sioux Falls](https://siouxfalls.com)** | **[Ascend Internship - Landscape Architecture](https://jobright.ai/jobs/info/6b182f8bb018f2dbc216b7a8?utm_campaign=1049&utm_source=git)** | Sioux Falls, SD, United States | On Site | Dec 08 |
@@ -134,8 +135,8 @@ For a complete list, click the following sortable link below:
 | **[RaceTrac](http://www.racetrac.com/)** | **[Architecture & Design Intern](https://jobright.ai/jobs/info/6b18356f6e492f1d10aa6cbb?utm_campaign=1049&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 08 |
 | **[W. W. Norton & Company, Inc.](http://www.wwnorton.com)** | **[Marketing and Digital Design Internship, Liveright Publishing, Spring 2027](https://jobright.ai/jobs/info/6b183140b018f2dbc216b8df?utm_campaign=1049&utm_source=git)** | New York, NY, United States | Remote | Dec 08 |
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Graphic Design Intern](https://jobright.ai/jobs/info/6b18199bd3076a5cf9a9f721?utm_campaign=1049&utm_source=git)** | Louisville, KY, United States | On Site | Dec 08 |
-| **[Microsoft](https://www.microsoft.com)** | **[UX Research INTERN](https://jobright.ai/jobs/info/6b171253bacfefb9f725bf36?utm_campaign=1049&utm_source=git)** | Redmond, WA, United States | On Site | Dec 08 |
-| ↳ | **[UX Research: Intern Opportunities for University Students](https://jobright.ai/jobs/info/6b15a4f57a738ffbabad7e4c?utm_campaign=1049&utm_source=git)** | Redmond, WA, United States | Hybrid | Dec 08 |
+| **[Microsoft](https://www.microsoft.com)** | **[UX Research: Intern Opportunities for University Students](https://jobright.ai/jobs/info/6b15a4f57a738ffbabad7e4c?utm_campaign=1049&utm_source=git)** | Redmond, WA, United States | Hybrid | Dec 08 |
+| ↳ | **[UX Research INTERN](https://jobright.ai/jobs/info/6b171253bacfefb9f725bf36?utm_campaign=1049&utm_source=git)** | Redmond, WA, United States | On Site | Dec 08 |
 | ↳ | **[Product Design INTERN](https://jobright.ai/jobs/info/6b171219bacfefb9f725bf0e?utm_campaign=1049&utm_source=git)** | Redmond, WA, United States | On Site | Dec 08 |
 | ↳ | **[Product Design: Internship Opportunities for University Students](https://jobright.ai/jobs/info/6b14e0007a738ffbabad6c89?utm_campaign=1049&utm_source=git)** | Redmond, WA, United States | Hybrid | Dec 08 |
 | **[Princess Cruises](http://www.princess.com)** | **[Intern, UX Design](https://jobright.ai/jobs/info/6afb24c604af1c9f075c443b?utm_campaign=1049&utm_source=git)** | Fort Lauderdale, FL, United States | On Site | Dec 08 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Universal Destinations & Experiences](https://corporate.universaldestinationsandexperiences.com)** | **[Universal Studios Hollywood, Universal Creative, Placemaking Design Internship – Summer 2027](https://jobright.ai/jobs/info/6b178ff9d3076a5cf9a9cde0?utm_campaign=1049&utm_source=git)** | Universal City, CA, United States | On Site | Dec 07 |
 | **[Pennoni](http://www.pennoni.com)** | **[Landscape Architect Intern](https://jobright.ai/jobs/info/6af36de180020ca3a897596c?utm_campaign=1049&utm_source=git)** | Leesburg, Virginia, United States | On Site | Dec 07 |
 | **[Pratt Industries](http://www.prattindustries.com)** | **[Design Intern](https://jobright.ai/jobs/info/6ac7d54044d6e65604a0492a?utm_campaign=1049&utm_source=git)** | Rockwall, TX, United States | On Site | Dec 07 |
-| **[Chartwells Higher Education Dining Services](http://chartwellshighered.com/)** | **[Graphic Design Intern, Chartwells Higher Ed / University of North Carolina - Charlotte](https://jobright.ai/jobs/info/6b178d2037079c74d5587840?utm_campaign=1049&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 07 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
