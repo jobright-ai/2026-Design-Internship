@@ -57,12 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[San Francisco 49ers](http://www.49ers.com)** | **[Intern, Graphic Design](https://jobright.ai/jobs/info/6b2b270af7e7f735c23b2c9c?utm_campaign=1049&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 22 |
 | **[VSE Aviation](http://www.vseaviation.com)** | **[UI/UX intern (3576)](https://jobright.ai/jobs/info/6b2b19b5fa9450e2fd07e4f8?utm_campaign=1049&utm_source=git)** | Miami, FL, United States | On Site | Dec 22 |
 | ↳ | **[UI/UX intern](https://jobright.ai/jobs/info/6b2ae24a2c400b47be4a3dca?utm_campaign=1049&utm_source=git)** | Miami, FL, United States | On Site | Dec 22 |
 | **[ZGF Architects](https://www.zgf.com)** | **[Architectural Designer (Architectural Intern)](https://jobright.ai/jobs/info/6b2aba0e0ca95bbbff87cca2?utm_campaign=1049&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 22 |
 | **[Perkins Eastman](http://www.perkinseastman.com)** | **[ForrestPerkins Summer Design 2027 Internship - Dallas](https://jobright.ai/jobs/info/6b2b12890ca95bbbff87f84c?utm_campaign=1049&utm_source=git)** | Dallas, TX, United States | On Site | Dec 22 |
-| ↳ | **[Summer 2027 Design Internship Program – San Francisco](https://jobright.ai/jobs/info/6b2b127d90afa188b0bd068c?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 22 |
 | ↳ | **[Summer 2027 Design Internship Program – Seattle](https://jobright.ai/jobs/info/6b2b128d0ca95bbbff87f853?utm_campaign=1049&utm_source=git)** | Seattle, WA, United States | On Site | Dec 22 |
+| ↳ | **[Summer 2027 Design Internship Program – San Francisco](https://jobright.ai/jobs/info/6b2b127d90afa188b0bd068c?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 22 |
 | ↳ | **[Summer 2027 Design Internship Program – Stamford](https://jobright.ai/jobs/info/6b2b12890ca95bbbff87f84e?utm_campaign=1049&utm_source=git)** | Stamford, CT, United States | On Site | Dec 22 |
 | ↳ | **[Summer 2027 Design Internship Program – Washington, DC](https://jobright.ai/jobs/info/6b2b128682ee6486b0b5578c?utm_campaign=1049&utm_source=git)** | Washington, DC, United States | On Site | Dec 22 |
 | ↳ | **[Summer 2027 Design Internship Program – Raleigh](https://jobright.ai/jobs/info/6b2b05820ca95bbbff87f608?utm_campaign=1049&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 22 |
@@ -71,8 +72,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer 2027 Design Internship Program – Los Angeles](https://jobright.ai/jobs/info/6b2b057090afa188b0bd0421?utm_campaign=1049&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 22 |
 | ↳ | **[Summer 2027 Design Internship Program – Pittsburgh](https://jobright.ai/jobs/info/6b2b05700ca95bbbff87f5ff?utm_campaign=1049&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 22 |
 | ↳ | **[Summer 2027 Design Internship Program – Chicago](https://jobright.ai/jobs/info/6b2b056f90afa188b0bd041e?utm_campaign=1049&utm_source=git)** | Chicago, IL, United States | On Site | Dec 22 |
-| ↳ | **[Summer 2027 Design Internship Program – Irvine](https://jobright.ai/jobs/info/6b2b056d0ca95bbbff87f5fc?utm_campaign=1049&utm_source=git)** | Irvine, CA, United States | On Site | Dec 22 |
 | ↳ | **[Summer 2027 Design Internship Program – Philadelphia](https://jobright.ai/jobs/info/6b2b056d2c400b47be4a50cb?utm_campaign=1049&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 22 |
+| ↳ | **[Summer 2027 Design Internship Program – Irvine](https://jobright.ai/jobs/info/6b2b056d0ca95bbbff87f5fc?utm_campaign=1049&utm_source=git)** | Irvine, CA, United States | On Site | Dec 22 |
 | ↳ | **[Summer 2027 Design Internship Program – New York](https://jobright.ai/jobs/info/6b2b056afa9450e2fd07df1f?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | ↳ | **[Summer 2027 Design Internship Program - Austin](https://jobright.ai/jobs/info/6b2b05690f76006e96e0ea37?utm_campaign=1049&utm_source=git)** | Austin, TX, United States | On Site | Dec 22 |
 | **[OhioHealth](https://www.ohiohealth.com/)** | **[User Experience Design Intern](https://jobright.ai/jobs/info/6b2ad3ba0ca95bbbff87dba0?utm_campaign=1049&utm_source=git)** | Columbus, OH, United States | Hybrid | Dec 22 |
@@ -113,6 +114,7 @@ For a complete list, click the following sortable link below:
 | **[JCDecaux](http://www.jcdecaux.com)** | **[Photography/Retouching Co-op](https://jobright.ai/jobs/info/6b2a41f7fe20d4b58224f49b?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | **[The H. Chambers Company](https://www.chambersusa.com)** | **[Interior Design Intern](https://jobright.ai/jobs/info/6b2a41f60ca95bbbff87a576?utm_campaign=1049&utm_source=git)** | Interior, SD, United States | On Site | Dec 22 |
 | **[DoorDash](http://www.doordash.com)** | **[Product Design, Intern (Summer 2027)](https://jobright.ai/jobs/info/6aa88a9da77a53f5a1579f91?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 21 |
+| **[VSE Corporation](https://www.vsecorp.com)** | **[UI/UX intern](https://jobright.ai/jobs/info/6b2b274f2c400b47be4a59ab?utm_campaign=1049&utm_source=git)** | Miami, FL, United States | On Site | Dec 21 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Design Assistant Intern](https://jobright.ai/jobs/info/6b2aa2500ca95bbbff87bfba?utm_campaign=1049&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 21 |
 | **[American Honda Motor Company, Inc.](https://www.honda.com)** | **[Creative Design and Research Co-op/Intern - Fall 2027](https://jobright.ai/jobs/info/6b29992414df4cb6e63d27e1?utm_campaign=1049&utm_source=git)** | Torrance, CA, United States | Hybrid | Dec 21 |
 | **[University of Illinois Chicago](https://uic.edu)** | **[Extra Help - Information Technology Technical Associate - Photography](https://jobright.ai/jobs/info/6b29f694095adb918529549c?utm_campaign=1049&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 21 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Architecture Intern (Kansas City)](https://jobright.ai/jobs/info/6a99899c90a313642c650cf6?utm_campaign=1049&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 21 |
 | **[Westwood Professional Services](http://www.westwoodps.com/)** | **[Architecture Intern](https://jobright.ai/jobs/info/6a997e1b8a8b765bc55f34c2?utm_campaign=1049&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 21 |
 | **[SPX Technologies](http://www.spx.com)** | **[Graphic Design Intern Job Details / our team](https://jobright.ai/jobs/info/6b0bad6d35efce80a22a3653?utm_campaign=1049&utm_source=git)** | Burr Ridge, IL, United States | On Site | Dec 21 |
-| **[EAPC](https://www.eapc.co.il)** | **[Interior Design Student Intern](https://jobright.ai/jobs/info/6b2954038adab3bec56148b1?utm_campaign=1049&utm_source=git)** | United States | Remote | Dec 20 |
-| **[Lenovo](https://www.lenovo.com/in/en)** | **[Creative Design Intern - Summer 2027](https://jobright.ai/jobs/info/6b2a20218c05d77f41275b72?utm_campaign=1049&utm_source=git)** | Chicago, IL, United States | On Site | Dec 20 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
