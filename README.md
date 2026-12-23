@@ -57,7 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[GBA](http://gbateam.com)** | **[Landscape Architect Intern](https://jobright.ai/jobs/info/6ae15da305a39c3e2c7125e0?utm_campaign=1049&utm_source=git)** | Lenexa, KS, United States | On Site | Dec 23 |
+| **[Simons Foundation](https://www.simonsfoundation.org)** | **[Art Intern, Quanta Magazine](https://jobright.ai/jobs/info/6b0e62d98da39f9dd1b91908?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[Advisors Excel](http://advisorsexcel.com)** | **[Creative Experience Team Intern](https://jobright.ai/jobs/info/6b2b97d38933287d37334db0?utm_campaign=1049&utm_source=git)** | Topeka, KS, United States | On Site | Dec 23 |
+| **[Omnicom](https://www.omc.com)** | **[Intern, Design](https://jobright.ai/jobs/info/6af34e17f6053e296fc7b3de?utm_campaign=1049&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 23 |
 | **[MSG Knicks](https://www.msgknicks.com/)** | **[Creative Operations - Summer 2027 Student Associate](https://jobright.ai/jobs/info/6b22499a229dc368d4afbe92?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[ForrestPerkins](http://forrestperkins.com)** | **[ForrestPerkins Summer Design 2027 Internship - Dallas](https://jobright.ai/jobs/info/6b2b5bba154a8943532bbc8c?utm_campaign=1049&utm_source=git)** | Dallas, TX, United States | On Site | Dec 22 |
 | **[San Francisco 49ers](http://www.49ers.com)** | **[Intern, Graphic Design](https://jobright.ai/jobs/info/6b2b270af7e7f735c23b2c9c?utm_campaign=1049&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 22 |
@@ -82,7 +85,7 @@ For a complete list, click the following sortable link below:
 | **[OhioHealth](https://www.ohiohealth.com/)** | **[User Experience Design Intern](https://jobright.ai/jobs/info/6b2ad3ba0ca95bbbff87dba0?utm_campaign=1049&utm_source=git)** | Columbus, OH, United States | Hybrid | Dec 22 |
 | **[MaRS Discovery District](http://marsdd.com)** | **[Intern, Content - Summer 2027](https://jobright.ai/jobs/info/6b2aff1882ee6486b0b55281?utm_campaign=1049&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 22 |
 | **[The Bluebird Group](http://www.thebluebirdgrp.com)** | **[Graphic Design Intern](https://jobright.ai/jobs/info/6afcba0dd86c15318a38d84c?utm_campaign=1049&utm_source=git)** | Rogers, AR, United States | On Site | Dec 22 |
-| **[Cavender's](https://www.cavenders.com/)** | **[Creative Intern](https://jobright.ai/jobs/info/6b049d147bec27df08f927bb?utm_campaign=1049&utm_source=git)** | Tyler, TX, United States | On Site | Dec 22 |
+| **[Cavender's](https://www.cavenders.com/)** | **[Creative Intern](https://jobright.ai/jobs/info/6b049de62d88b678f1177cdb?utm_campaign=1049&utm_source=git)** | Tyler, TX, United States | On Site | Dec 22 |
 | **[CYLNDR Studios](www.cylndr.com)** | **[CYLNDR Studios Internship - Jr. Designer](https://jobright.ai/jobs/info/6b2afa1290afa188b0bcfee5?utm_campaign=1049&utm_source=git)** | Durham, NC, United States | Hybrid | Dec 22 |
 | **[LJC](https://www.theljc.com)** | **[Architecture Intern](https://jobright.ai/jobs/info/6b2af64d0f76006e96e0e203?utm_campaign=1049&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 22 |
 | ↳ | **[Interior Design Intern](https://jobright.ai/jobs/info/6b2af631fa9450e2fd07d702?utm_campaign=1049&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 22 |
@@ -120,8 +123,8 @@ For a complete list, click the following sortable link below:
 | **[DoorDash](http://www.doordash.com)** | **[Product Design, Intern (Summer 2027)](https://jobright.ai/jobs/info/6aa88a9da77a53f5a1579f91?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 21 |
 | **[VSE Corporation](https://www.vsecorp.com)** | **[UI/UX intern](https://jobright.ai/jobs/info/6b2b274f2c400b47be4a59ab?utm_campaign=1049&utm_source=git)** | Miami, FL, United States | On Site | Dec 21 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Design Assistant Intern](https://jobright.ai/jobs/info/6b2aa2500ca95bbbff87bfba?utm_campaign=1049&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 21 |
-| **[Clayco](http://www.claycorp.com/)** | **[Interior Design Intern](https://jobright.ai/jobs/info/6b2b3e0a82ee6486b0b561f8?utm_campaign=1049&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 21 |
-| ↳ | **[Landscape Architect Intern](https://jobright.ai/jobs/info/6b2b3e0990afa188b0bd10e0?utm_campaign=1049&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 21 |
+| **[Clayco](http://www.claycorp.com/)** | **[Landscape Architect Intern](https://jobright.ai/jobs/info/6b2b3e0990afa188b0bd10e0?utm_campaign=1049&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 21 |
+| ↳ | **[Interior Design Intern](https://jobright.ai/jobs/info/6b2b3e0a82ee6486b0b561f8?utm_campaign=1049&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 21 |
 | ↳ | **[Architecture Intern](https://jobright.ai/jobs/info/6b2b3e05fa9450e2fd07eb9b?utm_campaign=1049&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 21 |
 | **[American Honda Motor Company, Inc.](https://www.honda.com)** | **[Creative Design and Research Co-op/Intern - Fall 2027](https://jobright.ai/jobs/info/6b29992414df4cb6e63d27e1?utm_campaign=1049&utm_source=git)** | Torrance, CA, United States | Hybrid | Dec 21 |
 | **[The Walt Disney Company](https://thewaltdisneycompany.com)** | **[UX Design Intern, Glendale CA, Summer 2027](https://jobright.ai/jobs/info/6b2b4f1582ee6486b0b564d1?utm_campaign=1049&utm_source=git)** | Glendale, CA, United States | On Site | Dec 21 |
@@ -133,8 +136,8 @@ For a complete list, click the following sortable link below:
 | **[Lionakis](http://lionakis.com)** | **[Student Intern Summer 2027 - Architecture](https://jobright.ai/jobs/info/6b29d8ac8adab3bec5619012?utm_campaign=1049&utm_source=git)** | Irvine, CA, United States | On Site | Dec 21 |
 | ↳ | **[Student Intern Summer 2027 - Interiors](https://jobright.ai/jobs/info/6b29d8a98c05d77f41274c76?utm_campaign=1049&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 21 |
 | ↳ | **[Student Intern Summer 2027 - Architecture](https://jobright.ai/jobs/info/6b29d3f08c05d77f41274b77?utm_campaign=1049&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 21 |
-| **[Atlassian](https://www.atlassian.com)** | **[Digital Asset Management (DAM) Operations Intern, 2027 Summer U.S.](https://jobright.ai/jobs/info/6aea3696913589212b1f49db?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 21 |
-| ↳ | **[Digital Asset Management (DAM) Operations Intern, 2027 Summer U.S.](https://jobright.ai/jobs/info/6afcb3d394232f5ac42d0d42?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 21 |
+| **[Atlassian](https://www.atlassian.com)** | **[Digital Asset Management (DAM) Operations Intern, 2027 Summer U.S.](https://jobright.ai/jobs/info/6afcb3d394232f5ac42d0d42?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 21 |
+| ↳ | **[Digital Asset Management (DAM) Operations Intern, 2027 Summer U.S.](https://jobright.ai/jobs/info/6aea3696913589212b1f49db?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 21 |
 | **[High Companies](https://www.high.net/)** | **[Architectural Intern](https://jobright.ai/jobs/info/6b2981e6095adb918529219e?utm_campaign=1049&utm_source=git)** | Lancaster, PA, United States | On Site | Dec 21 |
 | **[Kroenke Sports & Entertainment](https://www.ballarena.com)** | **[Graphic Design, Intern](https://jobright.ai/jobs/info/6b29c86e8adab3bec5618c81?utm_campaign=1049&utm_source=git)** | Denver, CO, United States | Hybrid | Dec 21 |
 | **[Lenovo](https://www.lenovo.com/in/en)** | **[Creative Design Intern - Summer 2027](https://jobright.ai/jobs/info/6b29c80c6b78cb6383714b0f?utm_campaign=1049&utm_source=git)** | Chicago, IL, United States | On Site | Dec 21 |
@@ -143,7 +146,7 @@ For a complete list, click the following sortable link below:
 | **[Shakopee Mdewakanton Sioux Community (SMSC)](https://www.shakopeedakota.org/)** | **[Creative Services Internship](https://jobright.ai/jobs/info/6b29961d6b78cb6383712e94?utm_campaign=1049&utm_source=git)** | Prior Lake, MN, United States | On Site | Dec 21 |
 | **[Ascension](https://www.ascensionpress.com)** | **[Graphic Design Intern, App/Alto Team](https://jobright.ai/jobs/info/6b2ab73382ee6486b0b5296e?utm_campaign=1049&utm_source=git)** | United States | Remote | Dec 21 |
 | **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Graphic Design Intern](https://jobright.ai/jobs/info/6b25b0228c05d77f4126705e?utm_campaign=1049&utm_source=git)** | Brampton, ON, Canada | On Site | Dec 21 |
-| **[State of Wisconsin Investment Board](http://www.swib.state.wi.us)** | **[UI/UX Intern](https://jobright.ai/jobs/info/6ab597bad85922de20ce27ae?utm_campaign=1049&utm_source=git)** | Madison, Wisconsin, United States | On Site | Dec 21 |
+| **[State of Wisconsin Investment Board](http://www.swib.state.wi.us)** | **[UI/UX Intern](https://jobright.ai/jobs/info/6ab7aee5d7fde2c08ec8bd6d?utm_campaign=1049&utm_source=git)** | Madison, Wisconsin, United States | On Site | Dec 21 |
 | **[Duolingo](https://www.duolingo.com)** | **[Motion Designer Thrive Intern](https://jobright.ai/jobs/info/6b1710d8de7588c096caf478?utm_campaign=1049&utm_source=git)** | Detroit, MI, United States | On Site | Dec 21 |
 | ↳ | **[Creative Technology, Thrive Intern](https://jobright.ai/jobs/info/6b29b0ed6b78cb63837141dc?utm_campaign=1049&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 21 |
 | **[King Technology, Inc.](https://www.kingtechnology.com/)** | **[Graphic Design Intern](https://jobright.ai/jobs/info/6b29afb6b389ac6326acfb02?utm_campaign=1049&utm_source=git)** | Minnetonka, MN, United States | On Site | Dec 21 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Realityworks, Inc](http://www.realityworks.com)** | **[Industrial Design Intern](https://jobright.ai/jobs/info/6b299289095adb9185292ae6?utm_campaign=1049&utm_source=git)** | Eau Claire, WI, United States | On Site | Dec 21 |
 | **[Children's Museum Houston](https://www.cmhouston.org/)** | **[Graphic Design Intern](https://jobright.ai/jobs/info/6b2ac5960f76006e96e0c82a?utm_campaign=1049&utm_source=git)** | Houston, TX, United States | On Site | Dec 21 |
 | **[Cleveland Metroparks](https://clevelandmetroparks.com/)** | **[Graphic Design Intern](https://jobright.ai/jobs/info/6b2988468c05d77f41272377?utm_campaign=1049&utm_source=git)** | Valley View, OH, United States | On Site | Dec 21 |
-| ↳ | **[Multimedia Intern](https://jobright.ai/jobs/info/6b29884114df4cb6e63d1dc0?utm_campaign=1049&utm_source=git)** | Valley View, OH, United States | On Site | Dec 21 |
-| **[Niles Bolton Associates](http://nilesbolton.com)** | **[Summer Intern, Interior Design](https://jobright.ai/jobs/info/6b2916478c05d77f4126f076?utm_campaign=1049&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 21 |
-| **[JOOPITER](https://www.joopiter.com)** | **[Graphic Design Intern](https://jobright.ai/jobs/info/6b2970528adab3bec5615b43?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
