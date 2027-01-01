@@ -60,12 +60,12 @@ For a complete list, click the following sortable link below:
 | **[LS3P ASSOCIATES LTD.](http://ls3p.com)** | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b25745914df4cb6e63c4711?utm_campaign=1049&utm_source=git)** | Savannah, GA, United States | On Site | Jan 01 |
 | ↳ | **[2027 Summer Intern - Interior Design](https://jobright.ai/jobs/info/6b2573858adab3bec560941e?utm_campaign=1049&utm_source=git)** | Charleston, SC, United States | On Site | Jan 01 |
 | ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b257391b389ac6326ac0e0f?utm_campaign=1049&utm_source=git)** | Charleston, SC, United States | On Site | Jan 01 |
-| ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b25737f14df4cb6e63c465d?utm_campaign=1049&utm_source=git)** | Greensboro, NC, United States | On Site | Jan 01 |
-| ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b25747f8c05d77f412650ae?utm_campaign=1049&utm_source=git)** | Jacksonville, FL, United States | On Site | Jan 01 |
 | ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b2574698c05d77f412650a1?utm_campaign=1049&utm_source=git)** | Greenville, SC, United States | On Site | Jan 01 |
-| ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b257455095adb9185285104?utm_campaign=1049&utm_source=git)** | Wilmington, NC, United States | On Site | Jan 01 |
-| ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b257392b389ac6326ac0e10?utm_campaign=1049&utm_source=git)** | Atlanta, GA, United States | On Site | Jan 01 |
+| ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b25747f8c05d77f412650ae?utm_campaign=1049&utm_source=git)** | Jacksonville, FL, United States | On Site | Jan 01 |
+| ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b25737f14df4cb6e63c465d?utm_campaign=1049&utm_source=git)** | Greensboro, NC, United States | On Site | Jan 01 |
 | ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b2574618c05d77f41265099?utm_campaign=1049&utm_source=git)** | Myrtle Beach, SC, United States | On Site | Jan 01 |
+| ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b257392b389ac6326ac0e10?utm_campaign=1049&utm_source=git)** | Atlanta, GA, United States | On Site | Jan 01 |
+| ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b257455095adb9185285104?utm_campaign=1049&utm_source=git)** | Wilmington, NC, United States | On Site | Jan 01 |
 | ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b257387b389ac6326ac0e01?utm_campaign=1049&utm_source=git)** | Charlotte, NC, United States | On Site | Jan 01 |
 | ↳ | **[2027 Summer Intern - Architecture](https://jobright.ai/jobs/info/6b2573848adab3bec560941d?utm_campaign=1049&utm_source=git)** | Columbia, SC, United States | On Site | Jan 01 |
 | **[WSP](http://www.wsp.com/)** | **[3D Animation & Motion Graphics Intern - Summer 2027](https://jobright.ai/jobs/info/6ae2621205a39c3e2c719dd4?utm_campaign=1049&utm_source=git)** | Bend, OR, United States | On Site | Jan 01 |
@@ -88,9 +88,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Interior Design Intern](https://jobright.ai/jobs/info/6ae225c7829a3bada1601943?utm_campaign=1049&utm_source=git)** | Tampa, FL, United States | On Site | Jan 01 |
 | **[Langan Engineering & Environmental Services](http://www.langan.com)** | **[Intern/Co-op – Landscape Architecture & Planning (Summer 2027)](https://jobright.ai/jobs/info/6ac76599f93c2e91aeb20089?utm_campaign=1049&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
 | **[Blizzard Entertainment](http://blizzard.com)** | **[Blizzard 2027 Summer Internships - Game Design (Card Design)](https://jobright.ai/jobs/info/6aff5905b88323bd981be0c8?utm_campaign=1049&utm_source=git)** | Irvine, California, United States | On Site | Jan 01 |
-| **[Studio Gang](http://studiogang.com)** | **[Architecture Design Intern](https://jobright.ai/jobs/info/6b37b54ad5e448a481ebb06f?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Jan 01 |
-| ↳ | **[Architecture Design Intern](https://jobright.ai/jobs/info/6b37b52cdc2f7ffbf87db3a8?utm_campaign=1049&utm_source=git)** | Chicago, IL, United States | On Site | Jan 01 |
+| **[Studio Gang](http://studiogang.com)** | **[Architecture Design Intern](https://jobright.ai/jobs/info/6b37b52cdc2f7ffbf87db3a8?utm_campaign=1049&utm_source=git)** | Chicago, IL, United States | On Site | Jan 01 |
 | ↳ | **[Architecture Design Intern](https://jobright.ai/jobs/info/6b37b5282b2a00ec06fcfe62?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | On Site | Jan 01 |
+| ↳ | **[Architecture Design Intern](https://jobright.ai/jobs/info/6b37b54ad5e448a481ebb06f?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Jan 01 |
 | **[Stripe](https://stripe.com)** | **[Product Design Intern](https://jobright.ai/jobs/info/6aed1809465e3d23713846f7?utm_campaign=1049&utm_source=git)** | San Francisco, California, United States | On Site | Dec 31 |
 | ↳ | **[Product Design Intern](https://jobright.ai/jobs/info/6aed194cab48a70793821396?utm_campaign=1049&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 31 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[2027 UX Design Technical Intern (May & August hires)](https://jobright.ai/jobs/info/6b373f1e2b2a00ec06fceda8?utm_campaign=1049&utm_source=git)** | Riverton, UT, United States | Remote | Dec 31 |
@@ -101,13 +101,13 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Student Intern (San Jose)](https://jobright.ai/jobs/info/6b36f00e6887318a209d1d8f?utm_campaign=1049&utm_source=git)** | Ontario, CA, United States | On Site | Dec 31 |
 | ↳ | **[Student Intern (Sacramento)](https://jobright.ai/jobs/info/6b36eff54d43cd23618cfc43?utm_campaign=1049&utm_source=git)** | Ontario, CA, United States | On Site | Dec 31 |
 | ↳ | **[Student Intern (Ontario)](https://jobright.ai/jobs/info/6b36effc58d1f681241543c0?utm_campaign=1049&utm_source=git)** | Ontario, CA, United States | On Site | Dec 31 |
-| ↳ | **[Student Intern (San Diego)](https://jobright.ai/jobs/info/6b36f003d5e448a481eb9555?utm_campaign=1049&utm_source=git)** | San Diego, CA, United States | On Site | Dec 31 |
 | ↳ | **[Student Intern, Interiors (Ontario)](https://jobright.ai/jobs/info/6b36effbd5e448a481eb9552?utm_campaign=1049&utm_source=git)** | Ontario, CA, United States | On Site | Dec 31 |
+| ↳ | **[Student Intern (San Diego)](https://jobright.ai/jobs/info/6b36f003d5e448a481eb9555?utm_campaign=1049&utm_source=git)** | San Diego, CA, United States | On Site | Dec 31 |
 | ↳ | **[Student Intern (Portland)](https://jobright.ai/jobs/info/6b36effa4d43cd23618cfc45?utm_campaign=1049&utm_source=git)** | Ontario, CA, United States | On Site | Dec 31 |
 | **[C.T. Male Associates Engineering, Surveying, Architecture, Landscape Architecture & Geology, DPC](http://ctmale.com)** | **[Architectural Student Intern](https://jobright.ai/jobs/info/6abbfec6d6acfd3dd29fb577?utm_campaign=1049&utm_source=git)** | Latham, NY, United States | On Site | Dec 31 |
 | **[Beenox](https://beenox.com/)** | **[Beenox Stage Été 2027 - Stagiaire artiste UI](https://jobright.ai/jobs/info/6b2550b014df4cb6e63c3464?utm_campaign=1049&utm_source=git)** | Quebec, Quebec, Canada | On Site | Dec 31 |
-| **[Stuller, Inc.](http://stuller.com)** | **[Jewelry Creative Design Intern](https://jobright.ai/jobs/info/6b36de7ed5e448a481eb938c?utm_campaign=1049&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 31 |
-| ↳ | **[Web Design Intern](https://jobright.ai/jobs/info/6b36de7fd5e448a481eb938e?utm_campaign=1049&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 31 |
+| **[Stuller, Inc.](http://stuller.com)** | **[Web Design Intern](https://jobright.ai/jobs/info/6b36de7fd5e448a481eb938e?utm_campaign=1049&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 31 |
+| ↳ | **[Jewelry Creative Design Intern](https://jobright.ai/jobs/info/6b36de7ed5e448a481eb938c?utm_campaign=1049&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 31 |
 | **[Timmons Group](http://www.timmons.com/)** | **[Landscape Designer Internship - Summer 2027](https://jobright.ai/jobs/info/6b370256d5e448a481eb98df?utm_campaign=1049&utm_source=git)** | Charlottesville, VA, United States | On Site | Dec 31 |
 | **[Webull Financial](https://www.webull.com)** | **[Webull 2027 Summer Internship - St Petersburg, FL](https://jobright.ai/jobs/info/6b36bcd96887318a209d12e5?utm_campaign=1049&utm_source=git)** | St. Petersburg, FL, United States | On Site | Dec 31 |
 | **[Riot Games](http://www.riotgames.com)** | **[Illustration Art Intern, Teamfight Tactics - Summer 2027](https://jobright.ai/jobs/info/6b1a096c7404ccda68b5cd0d?utm_campaign=1049&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 31 |
