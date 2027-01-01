@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Stuller, Inc.](http://stuller.com)** | **[Web Design Intern](https://jobright.ai/jobs/info/6b36de7fd5e448a481eb938e?utm_campaign=1049&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 31 |
+| ↳ | **[Jewelry Creative Design Intern](https://jobright.ai/jobs/info/6b36de7ed5e448a481eb938c?utm_campaign=1049&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 31 |
+| **[Listen In With KNN](http://www.listeninwithknn.com)** | **[Graphic Design Intern](https://jobright.ai/jobs/info/6b36de2658d1f6812415418e?utm_campaign=1049&utm_source=git)** | United States | Remote | Dec 31 |
 | **[Webull Financial](https://www.webull.com)** | **[Webull 2027 Summer Internship - St Petersburg, FL](https://jobright.ai/jobs/info/6b36bcd96887318a209d12e5?utm_campaign=1049&utm_source=git)** | St. Petersburg, FL, United States | On Site | Dec 31 |
 | **[Riot Games](http://www.riotgames.com)** | **[Illustration Art Intern, Teamfight Tactics - Summer 2027](https://jobright.ai/jobs/info/6b1a096c7404ccda68b5cd0d?utm_campaign=1049&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 31 |
 | **[Brunswick Corporation](http://www.brunswick.com)** | **[Mercury Marine: UX/UI Design Intern](https://jobright.ai/jobs/info/6a8c742a25fc4e7ae3db85b2?utm_campaign=1049&utm_source=git)** | Fond du Lac, WI, United States | On Site | Dec 31 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Norm's Greenhouse & Nursery LLC](https://www.linkedin.com/company/102004808)** | **[Ecological Nursery & Garden Design Intern](https://jobright.ai/jobs/info/6b32d50d253dbcd7bb02bdbf?utm_campaign=1049&utm_source=git)** | Aurora, SD, United States | On Site | Dec 28 |
 | **[Deft Robotics](https://www.deftai.co)** | **[Brand Design Intern (Strategy, Design & Content)](https://jobright.ai/jobs/info/6b321c56241a73c892d473fa?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 28 |
 | **[HDR](http://www.hdrinc.com)** | **[Architecture Intern (Raleigh)](https://jobright.ai/jobs/info/6b3296b476ff64cd1eb50c99?utm_campaign=1049&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 28 |
-| ↳ | **[Architecture Intern (Charlotte)](https://jobright.ai/jobs/info/6b327b5fa1c613142a3b69b8?utm_campaign=1049&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 28 |
-| **[Deft Robotics](https://www.deftai.co)** | **[Brand Design Intern (Strategy, Design & Content)](https://jobright.ai/jobs/info/6b320c702b2cc6cccfe782c6?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 28 |
-| **[QTS Data Centers](http://www.qtsdatacenters.com)** | **[Summer 2027 Internship: Photo and Video Marketing Production](https://jobright.ai/jobs/info/6aa457c91d92e2d05d1146d6?utm_campaign=1049&utm_source=git)** | Overland Park, KS, United States | On Site | Dec 28 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
