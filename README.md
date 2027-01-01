@@ -57,11 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[adidas](https://www.adidas-group.com)** | **[2027 US Undergraduate Internship - Footwear Designer: Statement and Streetwear](https://jobright.ai/jobs/info/6b3790032b2a00ec06fcf6f7?utm_campaign=1049&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Jan 01 |
+| ↳ | **[2027 US Undergraduate Internship - Apparel Development](https://jobright.ai/jobs/info/6b379000d5e448a481eba91f?utm_campaign=1049&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Jan 01 |
+| ↳ | **[2027 US Undergraduate Internship - Footwear Designer: Color Materials Graphics CCP](https://jobright.ai/jobs/info/6b378fffd5e448a481eba91e?utm_campaign=1049&utm_source=git)** | Portland, OR, United States | Hybrid | Jan 01 |
 | **[HDR](http://www.hdrinc.com)** | **[Summer 2027 Interior Design Intern](https://jobright.ai/jobs/info/6aa81de1654b2a9424cfaabf?utm_campaign=1049&utm_source=git)** | Tampa, FL, United States | On Site | Jan 01 |
 | **[Langan Engineering & Environmental Services](http://www.langan.com)** | **[Intern/Co-op - Landscape Architecture & Planning (Summer 2027)](https://jobright.ai/jobs/info/6aab05e976707040fb083b5f?utm_campaign=1049&utm_source=git)** | Chicago, IL, United States | On Site | Jan 01 |
-| **[The Beck Group](http://www.beckgroup.com)** | **[Architecture Intern](https://jobright.ai/jobs/info/6ae3960e77c09cb3bd4a7496?utm_campaign=1049&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
-| ↳ | **[Architecture Intern](https://jobright.ai/jobs/info/6ae22a8c1f9d9308370af05d?utm_campaign=1049&utm_source=git)** | Tampa, FL, United States | On Site | Jan 01 |
+| **[The Beck Group](http://www.beckgroup.com)** | **[Architecture Intern](https://jobright.ai/jobs/info/6ae22a8c1f9d9308370af05d?utm_campaign=1049&utm_source=git)** | Tampa, FL, United States | On Site | Jan 01 |
+| ↳ | **[Architecture Intern](https://jobright.ai/jobs/info/6ae3960e77c09cb3bd4a7496?utm_campaign=1049&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
 | ↳ | **[Interior Design Intern](https://jobright.ai/jobs/info/6ae225c7829a3bada1601943?utm_campaign=1049&utm_source=git)** | Tampa, FL, United States | On Site | Jan 01 |
+| **[Langan Engineering & Environmental Services](http://www.langan.com)** | **[Intern/Co-op – Landscape Architecture & Planning (Summer 2027)](https://jobright.ai/jobs/info/6ac76599f93c2e91aeb20089?utm_campaign=1049&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
 | **[Blizzard Entertainment](http://blizzard.com)** | **[Blizzard 2027 Summer Internships - Game Design (Card Design)](https://jobright.ai/jobs/info/6aff5905b88323bd981be0c8?utm_campaign=1049&utm_source=git)** | Irvine, California, United States | On Site | Jan 01 |
 | **[Vermilion](www.clubvermilion.com)** | **[Graphic Design Intern](https://jobright.ai/jobs/info/6b37573658d1f681241550ba?utm_campaign=1049&utm_source=git)** | New York, NY, United States | Hybrid | Dec 31 |
 | **[Stripe](https://stripe.com)** | **[Product Design Intern](https://jobright.ai/jobs/info/6aed1809465e3d23713846f7?utm_campaign=1049&utm_source=git)** | San Francisco, California, United States | On Site | Dec 31 |
@@ -74,12 +78,12 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Student Intern (San Jose)](https://jobright.ai/jobs/info/6b36f00e6887318a209d1d8f?utm_campaign=1049&utm_source=git)** | Ontario, CA, United States | On Site | Dec 31 |
 | ↳ | **[Student Intern (Sacramento)](https://jobright.ai/jobs/info/6b36eff54d43cd23618cfc43?utm_campaign=1049&utm_source=git)** | Ontario, CA, United States | On Site | Dec 31 |
 | ↳ | **[Student Intern (Ontario)](https://jobright.ai/jobs/info/6b36effc58d1f681241543c0?utm_campaign=1049&utm_source=git)** | Ontario, CA, United States | On Site | Dec 31 |
-| ↳ | **[Student Intern, Interiors (Ontario)](https://jobright.ai/jobs/info/6b36effbd5e448a481eb9552?utm_campaign=1049&utm_source=git)** | Ontario, CA, United States | On Site | Dec 31 |
 | ↳ | **[Student Intern (San Diego)](https://jobright.ai/jobs/info/6b36f003d5e448a481eb9555?utm_campaign=1049&utm_source=git)** | San Diego, CA, United States | On Site | Dec 31 |
+| ↳ | **[Student Intern, Interiors (Ontario)](https://jobright.ai/jobs/info/6b36effbd5e448a481eb9552?utm_campaign=1049&utm_source=git)** | Ontario, CA, United States | On Site | Dec 31 |
 | ↳ | **[Student Intern (Portland)](https://jobright.ai/jobs/info/6b36effa4d43cd23618cfc45?utm_campaign=1049&utm_source=git)** | Ontario, CA, United States | On Site | Dec 31 |
 | **[C.T. Male Associates Engineering, Surveying, Architecture, Landscape Architecture & Geology, DPC](http://ctmale.com)** | **[Architectural Student Intern](https://jobright.ai/jobs/info/6abbfec6d6acfd3dd29fb577?utm_campaign=1049&utm_source=git)** | Latham, NY, United States | On Site | Dec 31 |
-| **[Stuller, Inc.](http://stuller.com)** | **[Jewelry Creative Design Intern](https://jobright.ai/jobs/info/6b36de7ed5e448a481eb938c?utm_campaign=1049&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 31 |
-| ↳ | **[Web Design Intern](https://jobright.ai/jobs/info/6b36de7fd5e448a481eb938e?utm_campaign=1049&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 31 |
+| **[Stuller, Inc.](http://stuller.com)** | **[Web Design Intern](https://jobright.ai/jobs/info/6b36de7fd5e448a481eb938e?utm_campaign=1049&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 31 |
+| ↳ | **[Jewelry Creative Design Intern](https://jobright.ai/jobs/info/6b36de7ed5e448a481eb938c?utm_campaign=1049&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 31 |
 | **[Timmons Group](http://www.timmons.com/)** | **[Landscape Designer Internship - Summer 2027](https://jobright.ai/jobs/info/6b370256d5e448a481eb98df?utm_campaign=1049&utm_source=git)** | Charlottesville, VA, United States | On Site | Dec 31 |
 | **[Webull Financial](https://www.webull.com)** | **[Webull 2027 Summer Internship - St Petersburg, FL](https://jobright.ai/jobs/info/6b36bcd96887318a209d12e5?utm_campaign=1049&utm_source=git)** | St. Petersburg, FL, United States | On Site | Dec 31 |
 | **[Riot Games](http://www.riotgames.com)** | **[Illustration Art Intern, Teamfight Tactics - Summer 2027](https://jobright.ai/jobs/info/6b1a096c7404ccda68b5cd0d?utm_campaign=1049&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 31 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Digital Media Intern (In-Person) (Spring 2027)](https://jobright.ai/jobs/info/6afb81cec2bd7db01b8822b8?utm_campaign=1049&utm_source=git)** | Mobile, AL, United States | On Site | Dec 29 |
 | **[vineyard vines](http://www.vineyardvines.com)** | **[Spring 2027 Internship - Outlet Design](https://jobright.ai/jobs/info/6afa5faaa68705504bebba59?utm_campaign=1049&utm_source=git)** | Stamford, CT, United States | On Site | Dec 29 |
 | **[Mouser](http://mouser.com)** | **[Graphic Design Intern](https://jobright.ai/jobs/info/6b170e11de7588c096caf2fb?utm_campaign=1049&utm_source=git)** | Mansfield, TX, United States | On Site | Dec 29 |
-| ↳ | **[Technical Content Intern](https://jobright.ai/jobs/info/6b173003cdbb1ec8fa4ac736?utm_campaign=1049&utm_source=git)** | Mansfield, TX, United States | On Site | Dec 29 |
-| **[Stanley Black & Decker, Inc.](https://www.stanleyblackanddecker.com)** | **[Packaging Science Engineering Intern, Graphics/Graphic Design - Summer 2027](https://jobright.ai/jobs/info/6ad8d095b0725dc268dd61f0?utm_campaign=1049&utm_source=git)** | Towson, MD, United States | On Site | Dec 29 |
-| **[Obsidian Entertainment](http://www.obsidian.net/)** | **[Environment Artist - 2027 Summer Internship](https://jobright.ai/jobs/info/6b175367846376c5e53cacbd?utm_campaign=1049&utm_source=git)** | Irvine, CA, United States | On Site | Dec 29 |
-| **[Acadium](http://www.acadium.com)** | **[Content Creation Intern](https://jobright.ai/jobs/info/6b339b4a7705faf5cbe8ab17?utm_campaign=1049&utm_source=git)** | United States | Remote | Dec 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
