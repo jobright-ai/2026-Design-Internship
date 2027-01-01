@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[WSP](http://www.wsp.com/)** | **[3D Animation & Motion Graphics Intern - Summer 2027](https://jobright.ai/jobs/info/6ae2621205a39c3e2c719dd4?utm_campaign=1049&utm_source=git)** | Bend, OR, United States | On Site | Jan 01 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: Product Design Engineering Co-op, Advanced Development (January to June)](https://jobright.ai/jobs/info/6ae25600de23f466ec8c5366?utm_campaign=1049&utm_source=git)** | Needham, MA, United States | On Site | Jan 01 |
 | **[iCapital](https://icapital.com)** | **[Brand and Communications - Summer 2027 Intern](https://jobright.ai/jobs/info/6aff02de97dcc4fc8dca7cfe?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Jan 01 |
 | **[Aptive Environmental](http://goaptive.com/)** | **[Digital & Social Media Intern](https://jobright.ai/jobs/info/6b1b3425cff1146cbfb4a91f?utm_campaign=1049&utm_source=git)** | Provo, UT, United States | On Site | Jan 01 |
@@ -71,9 +72,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Interior Design Intern](https://jobright.ai/jobs/info/6ae225c7829a3bada1601943?utm_campaign=1049&utm_source=git)** | Tampa, FL, United States | On Site | Jan 01 |
 | **[Langan Engineering & Environmental Services](http://www.langan.com)** | **[Intern/Co-op – Landscape Architecture & Planning (Summer 2027)](https://jobright.ai/jobs/info/6ac76599f93c2e91aeb20089?utm_campaign=1049&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
 | **[Blizzard Entertainment](http://blizzard.com)** | **[Blizzard 2027 Summer Internships - Game Design (Card Design)](https://jobright.ai/jobs/info/6aff5905b88323bd981be0c8?utm_campaign=1049&utm_source=git)** | Irvine, California, United States | On Site | Jan 01 |
-| **[Studio Gang](http://studiogang.com)** | **[Architecture Design Intern](https://jobright.ai/jobs/info/6b37b52cdc2f7ffbf87db3a8?utm_campaign=1049&utm_source=git)** | Chicago, IL, United States | On Site | Jan 01 |
+| **[Studio Gang](http://studiogang.com)** | **[Architecture Design Intern](https://jobright.ai/jobs/info/6b37b5282b2a00ec06fcfe62?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | On Site | Jan 01 |
 | ↳ | **[Architecture Design Intern](https://jobright.ai/jobs/info/6b37b54ad5e448a481ebb06f?utm_campaign=1049&utm_source=git)** | New York, NY, United States | On Site | Jan 01 |
-| ↳ | **[Architecture Design Intern](https://jobright.ai/jobs/info/6b37b5282b2a00ec06fcfe62?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | On Site | Jan 01 |
+| ↳ | **[Architecture Design Intern](https://jobright.ai/jobs/info/6b37b52cdc2f7ffbf87db3a8?utm_campaign=1049&utm_source=git)** | Chicago, IL, United States | On Site | Jan 01 |
 | **[Stripe](https://stripe.com)** | **[Product Design Intern](https://jobright.ai/jobs/info/6aed1809465e3d23713846f7?utm_campaign=1049&utm_source=git)** | San Francisco, California, United States | On Site | Dec 31 |
 | ↳ | **[Product Design Intern](https://jobright.ai/jobs/info/6aed194cab48a70793821396?utm_campaign=1049&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 31 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[2027 UX Design Technical Intern (May & August hires)](https://jobright.ai/jobs/info/6b373f1e2b2a00ec06fceda8?utm_campaign=1049&utm_source=git)** | Riverton, UT, United States | Remote | Dec 31 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Krause Group](https://www.krausegroup.com)** | **[Sports Graphic Design Intern](https://jobright.ai/jobs/info/6afb30f45305ed998d91aca9?utm_campaign=1049&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 29 |
 | **[Burgess & Niple](http://burgessniple.com)** | **[Architectural Co-Op](https://jobright.ai/jobs/info/6b33f07f266ae79a6dd81768?utm_campaign=1049&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 29 |
 | **[Princess Cruises](http://www.princess.com)** | **[Intern, UX Design](https://jobright.ai/jobs/info/6afb24c604af1c9f075c443b?utm_campaign=1049&utm_source=git)** | Fort Lauderdale, FL, United States | On Site | Dec 29 |
-| **[GoFundMe](http://www.gofundme.com)** | **[Product Design Intern (2027)](https://jobright.ai/jobs/info/6b2090030f54700d3388fcfe?utm_campaign=1049&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
